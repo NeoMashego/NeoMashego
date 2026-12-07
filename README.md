@@ -3,7 +3,7 @@
 <h3>🌞 About me</h3> I am a student trying to grasp the intricacies of Software Development and my place in the industry.
 I am happy to be apart of this community and wish to learn many things as time passes.<br><br>
 
-<i><strong>Currently:</strong></i> a student at CodeSpace studying Software Development.<br>
+<i><strong>Currently:</strong></i> Junior Software Development. <br>
 <i><strong>Located:</strong></i> in Phalaborwa, Limpopo <br><br>
 
 <h3>💻 Currently Working on</h3>
